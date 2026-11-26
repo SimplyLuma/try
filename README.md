@@ -12,11 +12,11 @@ belong in this repository’s GitHub Releases.
 
 ## Download
 
-Latest preview: [Try Luma 0.7.9](https://github.com/SimplyLuma/try/releases/tag/v0.7.9).
+Latest preview: [Try Luma 0.7.9](https://gitlab.com/simplyluma/tools/try/-/releases/v0.7.9).
 
-- [macOS Apple silicon](https://github.com/SimplyLuma/try/releases/download/v0.7.9/Try.Luma-0.7.9-macos-arm64.dmg)
-- [Windows x86-64](https://github.com/SimplyLuma/try/releases/download/v0.7.9/Try-Luma-0.7.9-windows-x86_64.zip)
-- [Linux x86-64](https://github.com/SimplyLuma/try/releases/download/v0.7.9/Try-Luma-0.7.9-linux-x86_64.AppImage)
+- [macOS Apple silicon](https://media.simplyluma.com/releases/try/v0.7.9/Try.Luma-0.7.9-macos-arm64.dmg)
+- [Windows x86-64](https://media.simplyluma.com/releases/try/v0.7.9/Try-Luma-0.7.9-windows-x86_64.zip)
+- [Linux x86-64](https://media.simplyluma.com/releases/try/v0.7.9/Try-Luma-0.7.9-linux-x86_64.AppImage)
 
 The macOS download is Developer ID signed and Apple notarized, with approval
 tickets stapled to the app and disk image. Windows packages are unsigned.
@@ -35,7 +35,7 @@ automatic locking and idle sleep. SSH requires a key.
 ## Source and builds
 
 The application and shared LumaUI implementation are maintained together in
-[SimplyLuma/luma](https://github.com/SimplyLuma/luma):
+[SimplyLuma/luma](https://gitlab.com/simplyluma/luma):
 
 - Application: `src/luma-tester`
 - Linux, macOS and Windows packagers: `scripts/tester`
