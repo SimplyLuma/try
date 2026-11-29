@@ -17,6 +17,7 @@ Latest preview: [Try Luma 0.7.9](https://gitlab.com/simplyluma/tools/try/-/relea
 - [macOS Apple silicon](https://media.simplyluma.com/releases/try/v0.7.9/Try.Luma-0.7.9-macos-arm64.dmg)
 - [Windows x86-64](https://media.simplyluma.com/releases/try/v0.7.9/Try-Luma-0.7.9-windows-x86_64.zip)
 - [Linux x86-64](https://media.simplyluma.com/releases/try/v0.7.9/Try-Luma-0.7.9-linux-x86_64.AppImage)
+- [Linux ARM64](https://media.simplyluma.com/releases/try/v0.7.9/Try-Luma-0.7.9-linux-aarch64.AppImage)
 
 The macOS download is Developer ID signed and Apple notarized, with approval
 tickets stapled to the app and disk image. Windows packages are unsigned.
